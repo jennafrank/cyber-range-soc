@@ -4,6 +4,8 @@
 
 ***Investigate. Document. Advise.***
 
+**[Project site →](https://jennafrank.github.io/cyber-range-soc/)**
+
 ## What this project demonstrates
 
 Pacific Watch is an advisory-only Security Operations Center (SOC) built on the Log(N) Pacific Cyber Range, a live, intentionally vulnerable Azure training environment.
