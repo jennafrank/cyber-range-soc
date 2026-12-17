@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-label="Pacific Watch - Security Operations Center">
+  <defs>
+    <linearGradient id="pw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1420"/><stop offset="1" stop-color="#0b0e13"/>
+    </linearGradient>
+    <linearGradient id="pw-beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9A84C" stop-opacity="0.75"/><stop offset="1" stop-color="#C9A84C" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pw-glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="pw-lantern" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="pw-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#4A8DB7" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="799" height="189" rx="8" fill="url(#pw-bg)" stroke="#4A8DB7" stroke-opacity="0.35"/>
+  <rect x="1" y="1" width="798" height="188" rx="8" fill="url(#pw-grid)"/>
+
+  <!-- Lighthouse, restored from the original banner and scaled up -->
+  <g transform="translate(36,26) scale(1.28)">
+    <g stroke="#4A8DB7" stroke-width="1.1" fill="none" opacity="0.55">
+      <path d="M-20,85 Q-10,80 0,85 Q10,90 20,85 Q30,80 40,85"/>
+      <path d="M-25,90 Q-15,85 -5,90 Q5,95 15,90 Q25,85 35,90 Q45,85 50,90"/>
+    </g>
+    <polygon points="5,82 15,30 25,30 35,82" fill="#1a2332" stroke="#6FB4DC" stroke-width="1" opacity="0.95"/>
+    <g stroke="#6FB4DC" stroke-width="0.8" opacity="0.6">
+      <line x1="9" y1="70" x2="31" y2="70"/>
+      <line x1="11" y1="58" x2="29" y2="58"/>
+      <line x1="13" y1="46" x2="27" y2="46"/>
+    </g>
+    <rect x="12" y="24" width="16" height="10" rx="1" fill="#1a2332" stroke="#6FB4DC" stroke-width="1" opacity="0.95"/>
+    <polygon points="14,24 20,16 26,24" fill="#1a2332" stroke="#6FB4DC" stroke-width="1" opacity="0.95"/>
+    <circle cx="20" cy="29" r="3.2" fill="#F2D37A" filter="url(#pw-lantern)"/>
+    <polygon points="23,27 78,11 78,21 23,31" fill="url(#pw-beam)" opacity="0.5"/>
+    <polygon points="23,29 68,44 68,54 23,31" fill="url(#pw-beam)" opacity="0.26"/>
+  </g>
+  <text x="80" y="166" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="9" fill="#8FC0DE" text-anchor="middle" letter-spacing="0.5">FOUR SHIFTS</text>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">
+    <text x="400" y="78" font-size="34" font-weight="700" fill="#4A8DB7" letter-spacing="9" filter="url(#pw-glow)">PACIFIC WATCH</text>
+    <text x="400" y="104" font-size="12" fill="#c9d1d9" letter-spacing="2">Security Operations Center</text>
+    <text x="400" y="132" font-size="10" fill="#8b949e" letter-spacing="1">Fusion SOC · 6 teams · ~50 builders · 15 leaders · Sentinel + Jira</text>
+  </g>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="end" fill-opacity="0.95">
+    <text x="760" y="40" fill="#7FB8DC">SIEM →</text>
+    <text x="760" y="56" fill="#7FB8DC">SOAR →</text>
+    <text x="760" y="72" fill="#4A8DB7">HUNT →</text>
+    <text x="760" y="88" fill="#4A8DB7">DFIR</text>
+    <text x="760" y="104" fill="#3FB950">Tier 1 / Tier 2 queues</text>
+    <text x="760" y="166" font-size="10" fill="#4A8DB7" fill-opacity="0.9">on watch</text>
+  </g>
+</svg>
