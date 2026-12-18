@@ -106,6 +106,12 @@ Knowing when to escalate, to whom, and with what context is part of the job: the
 
 ---
 
+## How I used AI
+
+I used Claude (Anthropic) to help draft, format and build parts of this project. I made the decisions and checked the results.
+
+---
+
 ## Read more
 
 - [Case study 01: the 316-case queue flood](https://github.com/jennafrank/cyber-range-soc/blob/main/docs/case-studies/01-queue-flood-316-cases.md)
